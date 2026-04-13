@@ -74,5 +74,9 @@ int main()
         bigint_copy (&b, c);
     }
     bigint_print(a);
+
+    da_free(a);
+    da_free(b);
+    da_free(c);
     return 0;
 }

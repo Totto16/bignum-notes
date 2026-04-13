@@ -13,5 +13,9 @@ int main(void)
         mpz_set(b, c);
     }
     gmp_printf("%Zd\n", a);
+    
+    mpz_clear(a);
+    mpz_clear(b);
+    mpz_clear(c);
     return 0;
 }
