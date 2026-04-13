@@ -59,7 +59,7 @@ int main(int argc, char **argv)
     cmd_append(&cmd, "-L"BUILD_FOLDER"bigint_c/");
     cmd_append(&cmd, "-Wl,-rpath,"BUILD_FOLDER"bigint_c/");
     cmd_append(&cmd, "-lbigint_c");
-    if (!cmd_run(&cmd, .async = &procs)) return 1;
+    if (!cmd_run(&cmd)) return 1;
 
 
     uint64_t begin, end;
